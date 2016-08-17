@@ -8,7 +8,6 @@ Some of you have asked for suggestions on how best to take measurements.  Here a
 * I generally place the phone vertically, along the centerline of the subject, although a horizontal position also works.  Primary considerations are that the subject remains relaxed that the phone doesn’t wobble.
 * Very gently hold the phone on place, just enough pressure the counter the force of gravity and keep the phone from falling.  Anything stronger may counter the subjects respiration movements.  In the case of infants in a reclined position, you may find that you do not need to hold the phone since it is already stable.
 
-
 #Nasal Measurements
 
 * Nasal measurements should be made when the subject is as relaxed as possible, breathing normally and regularly through the nose (with mouth closed).
@@ -17,3 +16,5 @@ Some of you have asked for suggestions on how best to take measurements.  Here a
 * The tool includes a strip-chart display (see example below) to help guide microphone placement.  What we’re looking for is a regular respiration pattern, with relatively consistent amplitudes across respiration cycles.  
 * The relative amplitudes of the inhale and exhale phases can vary from subject to subject — this is to be expected.  In some instances both inhale and exhale have similar amplitude, whereas in other instanced on of the phases may be barely visible.  Both will lead to proper measurements as long as the overall pattern is relatively consistent across cycles.
 * If for some reason your are unhappy with a recording, you can press the Cancel button at any time.  Pleasing Cancel at the end of a measure will discard that measurement.  You can then start another measurement from the top-level menu.
+
+![Sample Stripchart](https://github.com/williamsdoug/mRespireKits/blob/master/screenshots/Screen_Shot_stripchart.png)
