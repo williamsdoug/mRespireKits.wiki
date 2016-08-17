@@ -8,6 +8,11 @@ Some of you have asked for suggestions on how best to take measurements.  Here a
 * I generally place the phone vertically, along the centerline of the subject, although a horizontal position also works.  Primary considerations are that the subject remains relaxed that the phone doesn’t wobble.
 * Very gently hold the phone on place, just enough pressure the counter the force of gravity and keep the phone from falling.  Anything stronger may counter the subjects respiration movements.  In the case of infants in a reclined position, you may find that you do not need to hold the phone since it is already stable.
 
+Below are some additional notes by Gaitan using mRespire with a young infant:
+
+> I recently took numerous abdominal measurements of my 3 month old granddaughter. I was seated with my granddaughter lying on her back across my lap with her head lying inside the crease of my elbow (similar to when I'm feeding her). I entered the New Patient Profile information, touched the Abdominal Measurement button, placed the phone on her stomach and once it was steady I touched the Start Measurement button. I was able to get successful measurements without holding the phone since it was lying steadily on her stomach.
+
+
 #Nasal Measurements
 
 * Nasal measurements should be made when the subject is as relaxed as possible, breathing normally and regularly through the nose (with mouth closed).
