@@ -26,5 +26,5 @@ Below are some additional notes by Gaitan using mRespire with a young infant:
 ###Sample Stripchart During Nasal Recording
 ![Sample Stripchart](https://github.com/williamsdoug/mRespireKits/blob/master/screenshots/Screen_Shot_stripchart.png)
 
-###Location of Microphone
+###Location Of Microphone For A Typical Android Phone
 ![Phone layout](https://github.com/williamsdoug/mRespireKits/blob/master/screenshots/D-Tree%20Phone%20Layout.png)
