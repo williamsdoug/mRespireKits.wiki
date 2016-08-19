@@ -6,7 +6,7 @@ Some of you have asked for suggestions on how best to take measurements.  Here a
 * These measurements are best made with the subject either sitting (older subjects) or laying down (infants) and as relaxed as possible.    Don’t take measurements while the subject is standing, since this position can result in erroneous readings.
 * Place the phone between the bottom center of the rib cage and the navel.  If you were to touch this part of the belly lightly, you should be able to sense movement through your fingertips. 
 * I generally place the phone vertically, along the centerline of the subject, although a horizontal position also works.  Primary considerations are that the subject remains relaxed that the phone doesn’t wobble.
-* Very gently hold the phone on place, with just enough pressure the counter the force of gravity and keep the phone from falling.  Anything stronger may counter the subjects respiration movements.  In the case of infants in a reclined position, you may find that you do not need to hold the phone since it may already be stable.
+* Very gently hold the phone in place, with just enough pressure the counter the force of gravity and keep the phone from falling.  Anything stronger may counter the subjects respiration movements.  In the case of infants in a reclined position, you may find that you do not need to hold the phone since it may already be stable.
 
 Below are some additional notes by Gaitan using mRespire with a young infant:
 
